@@ -3,7 +3,7 @@ import numpy as np
 
 from LES_sensitivity import ueff_calculation_efficient, plot_results
 
-results = ueff_calculation_efficient.ueff_polar(nproc=30)
+results = ueff_calculation_efficient.ueff_polar(nproc=8)
 os.makedirs("results/LES_sensitivity", exist_ok=True)
 
 np.savez(
